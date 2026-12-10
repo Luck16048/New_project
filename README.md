@@ -1,6 +1,6 @@
 # FinTrack Cloud
 
-![CI](https://github.com/Luck16048/New_project/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/Luck16048/upd-fintrack/actions/workflows/ci.yml/badge.svg)
 
 ## Application Description
 
