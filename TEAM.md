@@ -3,7 +3,7 @@
 ## Team Members
 
 - Anna Dotsenko | Kmuupl | frontend | kmuuplyk@gmail.com
-- Karyna Parkhomenko | Luck16048] | backend | karinaparhomenko2007@gmail.com
+- Karyna Parkhomenko | Luck16048 | backend | karinaparhomenko2007@gmail.com
 
 ## Cloud Resources
 
