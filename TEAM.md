@@ -2,12 +2,12 @@
 
 ## Team Members
 
-- Anna Dotsenko | Kmuupl | [Agreed role] | kmuuplyk@gmail.com
-- [Imię i nazwisko koleżanki] | [GitHub login] | [Agreed role] | [GitHub email]
+- Anna Dotsenko | Kmuupl | frontend | kmuuplyk@gmail.com
+- Karyna Parkhomenko | Luck16048] | backend | karinaparhomenko2007@gmail.com
 
 ## Cloud Resources
 
-- Firebase Project | [Project ID] | [Person responsible]
+- Firebase Project | financial-tracker-5a0fc | Karyna Parkhomenko
 - Cloud subscription | AWS Free Plan | Anna Dotsenko
 
 ## Roles and Responsibilities
