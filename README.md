@@ -1,68 +1,38 @@
-# [Application Name]
+# FinTrack Cloud
 
-![CI](https://github.com/ORGANIZATION/REPOSITORY/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/Luck16048/New_project/actions/workflows/ci.yml/badge.svg)
 
 ## Application Description
 
-[Write 2–4 sentences describing your application.]
-
-- **Target users:** [Who will use the application?]
-- **Problem:** [What problem does the application solve?]
-- **Solution:** [What can users do with the application?]
+FinTrack Cloud is a personal finance management application designed for people who want to track their income and expenses and manage their budgets. It helps users organize financial transactions, monitor spending habits and maintain better control over their personal finances. Users can add transactions manually, categorize expenses, set monthly budgets, upload receipt images and receive notifications when their spending approaches or exceeds a budget limit.
 
 ## Minimal Requirements
 
 | Requirement | Implementation in Our Application |
 |---|---|
-| User authentication and roles | [Describe registration, login and user roles.] |
-| User data | [Describe what user data is stored and managed.] |
-| File upload | [Describe what files users can upload and how they are used.] |
-| Event-triggered action | [Describe what happens automatically after a specific event.] |
-| Frontend + API | [Describe the frontend, backend and how they communicate.] |
-| Increased traffic scenario | [Describe how the application handles an increased number of users or requests.] |
+| User authentication and roles | Users can register, log in and manage their personal accounts. The application provides separate User and Admin roles with different permissions. |
+| User data | The application stores user profiles, financial transactions, expense categories and individual budget settings. Each user can access only their own financial data. |
+| File upload | Users can upload receipt images and attach them to individual financial transactions. |
+| Event-triggered action | The application automatically sends a notification when a user's spending reaches a defined budget threshold or exceeds the budget limit. |
+| Frontend + API | A mobile frontend communicates with a cloud-hosted backend through a REST API to manage user accounts, transactions, budgets and notifications. |
+| Increased traffic scenario | The cloud infrastructure supports multiple users accessing and updating their financial data simultaneously, including adding transactions and retrieving financial summaries. |
 
 ## Main Features
 
-1. [Feature 1]
-2. [Feature 2]
-3. [Feature 3]
-4. [Feature 4]
-5. [Feature 5]
-6. [Feature 6]
-7. [Additional feature]
-8. [Additional feature]
+1. User registration and login.
+2. Personal financial profile management.
+3. Manual income and expense tracking.
+4. Transaction categorization.
+5. Monthly budgets and spending limits.
+6. Receipt image uploads.
+7. Automatic budget threshold notifications.
+8. Financial summaries and spending statistics.
+9. Transaction history and filtering.
 
 ## Technologies
 
-| Component | Technology |
-|---|---|
-| Frontend | [Technology] |
-| Backend | [Technology] |
-| Database | [Technology] |
-| Cloud Platform | [AWS / Azure / Other] |
-| File Storage | [Technology / Service] |
-| Authentication | [Technology / Service] |
-| CI/CD | [Technology] |
-
-## Project Structure
-
-[Brief description of the main directories and files.]
-
-## Getting Started
-
-### Prerequisites
-
-- [Required software and versions]
-- [Required accounts or services]
-
-### Installation
-
-[Steps to clone and configure the project.]
-
-### Running the Application
-
-[Commands or instructions to start the application.]
+To be determined.
 
 ## Team
 
-See [TEAM.md](TEAM.md) for team members, roles and cloud resources.
+See [TEAM.md](TEAM.md) for team members and responsibilities.
